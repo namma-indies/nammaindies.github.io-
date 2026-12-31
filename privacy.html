@@ -265,13 +265,13 @@
     </nav>
     <h1>Privacy</h1>
     <p class="tagline">what indiedex stores, and who can see it</p>
-    <p class="updated">Last updated 24 October 2026</p>
+    <p class="updated">Last updated 31 December 2026</p>
   </header>
 
   <section>
     <p class="lede">IndieDex is a small pilot run by Namma Indies. You photograph street dogs; we work out which ones you have already met. This page says exactly what that involves, in plain language.</p>
 
-    <p>The short version: we store your email, your photos, and where and when each photo was taken. Everyone else in the pilot can see those sightings on a shared map. We don't run ads, we don't use analytics, and we don't sell or share any of it with anyone outside the pilot.</p>
+    <p>The short version: we store your email, your photos and clips, any notes you type or speak, and where and when each sighting was made. Everyone else in the pilot can see those sightings on a shared map. We don't run ads, we don't use analytics, and we don't sell or share any of it with anyone outside the pilot.</p>
   </section>
 
   <section>
@@ -281,11 +281,15 @@
 
     <p><strong>Photos you take or import.</strong> Whatever you upload, at the resolution you upload it.</p>
 
+    <p><strong>Clips, with their sound.</strong> If you record or import a short video, we keep the clip and the still frames we take from it. Other people see the frames. The sound stays with the clip and is treated like a voice note.</p>
+
+    <p><strong>Notes, typed or spoken.</strong> A typed note is shown with the sighting to anyone who can see it. A voice note is different: we keep the recording, turn it into text, translate that into English if you spoke another language, and suggest details about the dog for you to accept or dismiss. In the app, only you can play the recording or read the transcript. Whatever you say near the microphone is recorded, so other people's voices can end up in it too.</p>
+
     <p><strong>Where and when.</strong> Every sighting carries a timestamp and, usually, a coordinate. That comes from one of three places, and we record which: your device's GPS at the moment you shoot; the location already saved inside a photo you imported from your camera roll; or a point you place on the map yourself. If none of those are available, the sighting is stored without a location.</p>
 
-    <p><strong>What the model works out.</strong> For each dog photo we compute a numeric fingerprint and store it alongside the photo. That is what lets the app say "you have seen this dog before". It describes the dog, not you.</p>
+    <p><strong>What the model works out.</strong> For each dog photo we compute a numeric fingerprint and store it alongside the photo. That is what lets the app say "you have seen this dog before". It describes the dog, not you. If you left no note, a model may also write a line or two describing the dog from its photos, which only you see. Every upload is checked by a model for people and indoor scenes before anyone else can see it, and a person on our team looks at the ones it holds back.</p>
 
-    <p>That is the whole list. There is no analytics package, no advertising SDK, no crash-reporting library, and no third-party tracker anywhere in the app or on this site. We do not ask for your contacts, your phone number, or anything from your device beyond the camera, the photos you choose, and location while you are using it.</p>
+    <p>That is the whole list. There is no analytics package, no advertising SDK, no crash-reporting library, and no third-party tracker anywhere in the app or on this site. We do not ask for your contacts, your phone number, or anything from your device beyond the camera, the microphone when you record a clip or a voice note, the photos and clips you choose, and location while you are using it.</p>
   </section>
 
   <section>
@@ -311,11 +315,14 @@
 
     <p>On servers we run ourselves, in AWS's Mumbai region. Photos sit in our own storage bucket in the same region. Your data does not leave India in the ordinary course of using the app.</p>
 
-    <p>Two outside services are involved, both narrowly:</p>
+    <p>The models that recognise dogs, write out voice notes and describe photos run on a machine we operate ourselves. We do not send your photos, clips or recordings to an outside AI service.</p>
+
+    <p>Three outside services are involved, each narrowly:</p>
 
     <ul>
       <li><strong>Amazon Web Services</strong> hosts the server, the database and the photos, and sends the sign-in emails. AWS is our infrastructure provider, not a party we share data with for its own purposes.</li>
       <li><strong>CARTO</strong> serves the background map tiles. When the map loads, your device fetches those tiles directly from CARTO, so they see your IP address — the same as any website that loads a map. They receive nothing about your dogs, your sightings or your account.</li>
+      <li><strong>OpenStreetMap</strong> looks up place names. When you search for a place, our server passes on the words you typed and a rough area to look in. It also asks for the neighbourhood name of each 1&nbsp;km square on the map. OpenStreetMap sees our server's address, not yours, and never an exact spot.</li>
     </ul>
   </section>
 
@@ -332,7 +339,7 @@
 
     <p>Sightings are meant to accumulate — a record of a dog is worth more the longer it runs, which is the entire point of the project — so we keep them indefinitely by default. Sign-in tokens are stored only as a hash, expire in 30 minutes, and are destroyed the moment they are used.</p>
 
-    <p><strong>You can ask us to delete your account and everything you contributed, and we will.</strong> Email <a href="mailto:nammaindies@gmail.com">nammaindies@gmail.com</a> and we will remove your account, your photos and your sightings, and confirm when it is done. You can also ask for a copy of what we hold about you. There is no form and no waiting period; a person reads the mail.</p>
+    <p><strong>You can delete a sighting, or your whole account, from inside the app.</strong> Deleting your account hides your sightings straight away. Seven days later we delete the account, your photos and clips, your recordings and your sightings; until then you can sign in and change your mind. You can also email <a href="mailto:nammaindies@gmail.com">nammaindies@gmail.com</a>, for this or for a copy of what we hold about you, and a person will read it.</p>
   </section>
 
   <section>
