@@ -279,7 +279,7 @@
 
     <p><strong>Your email address</strong> — so we can send you a sign-in link. That is the only thing we use it for. If you joined with a shared passcode instead, we store the name you typed and no address at all.</p>
 
-    <p><strong>Photos you take or import.</strong> Whatever you upload, at the resolution you upload it.</p>
+    <p><strong>Photos you take or import.</strong> Whatever you upload, at the resolution you upload it. We read the date and place saved inside a photo, then strip that hidden information out of the copy we store.</p>
 
     <p><strong>Clips, with their sound.</strong> If you record or import a short video, we keep the clip and the still frames we take from it. Other people see the frames. The sound stays with the clip and is treated like a voice note.</p>
 
@@ -290,6 +290,8 @@
     <p><strong>What the model works out.</strong> For each dog photo we compute a numeric fingerprint and store it alongside the photo. That is what lets the app say "you have seen this dog before". It describes the dog, not you. If you left no note, a model may also write a line or two describing the dog from its photos, which only you see. Every upload is checked by a model for people and indoor scenes before anyone else can see it, and a person on our team looks at the ones it holds back.</p>
 
     <p>That is the whole list. There is no analytics package, no advertising SDK, no crash-reporting library, and no third-party tracker anywhere in the app or on this site. We do not ask for your contacts, your phone number, or anything from your device beyond the camera, the microphone when you record a clip or a voice note, the photos and clips you choose, and location while you are using it.</p>
+
+    <p><strong>Your IP address.</strong> Our server sees it, as every server does. It shows up in logs that are overwritten as they fill. We also use it, in scrambled form, to slow down spam and password guessing.</p>
   </section>
 
   <section>
@@ -308,6 +310,14 @@
     <p>Matching is unaffected, because the blurring applies only to what is shown. We store the exact coordinate, and the app uses it to check whether a new photo was taken within a few hundred metres of where a dog was seen before. Nobody else is shown it.</p>
 
     <p>Even blurred, a sighting near your home tells others roughly which part of town you are in. That is why the pilot is small and sign-in is required &mdash; nothing is public, nothing is indexed by search engines, and there is no anonymous access. Think of it as a shared notebook among people who opted in, not a public map.</p>
+  </section>
+
+  <section>
+    <h2>People in photos</h2>
+
+    <p>IndieDex is for dogs and cats, and streets are full of people. Please frame the animal, and leave out faces, number plates and the inside of anyone's home where you can. We do not run face recognition and we do not try to work out who anyone is.</p>
+
+    <p>If you are in a photo, a clip or a recording and would rather not be, write to <a href="mailto:nammaindies@gmail.com">nammaindies@gmail.com</a>. You do not need an account to ask. If you use the app, report the sighting as &ldquo;people or private information&rdquo; and someone on our team will look at it.</p>
   </section>
 
   <section>
@@ -332,6 +342,8 @@
     <p>We do not sell your data. We do not share it with advertisers, brokers, or any third party for their own use. We do not track you across other apps or websites. We do not build a profile of you. There is no monetisation of any kind in IndieDex, and no plan for one.</p>
 
     <p>If that ever changes, this page changes first, and we will tell you before it takes effect rather than after.</p>
+
+    <p>The law can require us to hand something over. If it does, we give only what we are required to, and we tell you unless we are not allowed to.</p>
   </section>
 
   <section>
@@ -340,6 +352,8 @@
     <p>Sightings are meant to accumulate — a record of a dog is worth more the longer it runs, which is the entire point of the project — so we keep them indefinitely by default. Sign-in tokens are stored only as a hash, expire in 30 minutes, and are destroyed the moment they are used.</p>
 
     <p><strong>You can delete a sighting, or your whole account, from inside the app.</strong> Deleting your account hides your sightings straight away. Seven days later we delete the account, your photos and clips, your recordings and your sightings; until then you can sign in and change your mind. You can also email <a href="mailto:nammaindies@gmail.com">nammaindies@gmail.com</a>, for this or for a copy of what we hold about you, and a person will read it.</p>
+
+    <p><strong>A few things stay after you go, without your name.</strong> A dog that other people have also logged keeps their photos and their record. Your answers about whether two photos show the same dog stay too. Copies in our backups are deleted when those backups expire.</p>
   </section>
 
   <section>
